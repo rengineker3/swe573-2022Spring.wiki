@@ -3,5 +3,5 @@
 :sparkles: [[ Requirements ]]  
 :sparkles: [[ Use Case Diagrams ]]  
 :sparkles: [[ Activity Tracking ]]  
-:sparkles: [[ Software Design Details ]]
+:sparkles: [[ Software Design Details ]]  
 :sparkles: [[ Additional Notes From Developer ]]   
