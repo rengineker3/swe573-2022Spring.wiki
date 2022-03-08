@@ -3,5 +3,6 @@
 :sparkles: [[ Requirements ]]  
 :sparkles: [[ Use Case Diagrams ]]  
 :sparkles: [[ Activity Tracking ]]  
+>> [[ Week 1 ]]  
 :sparkles: [[ Software Design Details ]]  
 :sparkles: [[ Additional Notes From Developer ]]   
