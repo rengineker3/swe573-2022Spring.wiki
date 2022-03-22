@@ -3,8 +3,8 @@
 <li>:sparkles: [[ Project Description ]]  
 <li>:sparkles: [[ Requirements ]]
   <ul>
-      <li>:star:[[ Requirement Elicitation Questions ]]</li>
-      <li>:star:[[ Project Requirements ]]</li>
+      <li>[[ Requirement Elicitation Questions ]]</li>
+      <li>[[ Project Requirements ]]</li>
     </ul>
 <li>:sparkles: [[ Use Case Diagrams ]]  
 <li>:sparkles: [[ Activity Tracking ]]   
