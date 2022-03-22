@@ -20,6 +20,10 @@
 - [ ] Does system provide users to like each others content? 
 - [ ] Does system provide users to comment each others content?
 
+## Interactions
+
+- [ ] Does system provide a notification feature? 
+- [ ] Does system provide to all users like and comment every content or only attendees can like and comment on the content?
 
 
 ## Following Feature
