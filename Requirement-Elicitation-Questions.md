@@ -8,8 +8,16 @@
 
 * How people enroll other users content? 
 * How users manage the trainees with accept/decline options or not?
-* How users can share their feedback with ratings or comments?
+* How users can share their feedback with ratings or comments with following or not?
 
+
+## Registration & Profile & Profile Update
+
+- [ ] Does system provide quick registration page at the beginning?
+- [ ] Does system provide detail profile update form?
+- [ ] Does system provide profile picture for the users? 
+- [ ] Does system provide a bio section on the profile page?
+- [ ] Does system provide followers number on the profile page?
 
 
 ## Sharing Content
