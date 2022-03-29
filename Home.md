@@ -3,6 +3,10 @@ This repository is created for BOUN SWE 573 Master course. All including are rel
 You can free to see and check the repository. 
 You can see project details by following these links.
 
+
+***
+
+
 :speech_balloon: [For the Project Description](https://github.com/rengineker3/swe573-2022Spring/wiki/Project-Description)
 
 This is a Co-Learning and Hangout website where users can share their knowledge, contents, professions. You can click the link above and learn more details :alien:
