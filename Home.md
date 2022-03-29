@@ -5,12 +5,12 @@ You can see project details by following these links.
 
 :speech_balloon: [For the Project Description](https://github.com/rengineker3/swe573-2022Spring/wiki/Project-Description)
 
-Brief description of the project will be added after requirement elicitation is over. 
+This is a Co-Learning and Hangout website where users can share their knowledge, contents, professions. You can click the link above and learn more details :alien:
 
 :thought_balloon: [For the Project Requirements](https://github.com/rengineker3/swe573-2022Spring/wiki/Requirements)
 
-Requirements of the project will be added after requirement elicitation is over. 
+Requirements of the project can be reached by clicking link at the above. 
 
 :art: [For Software Design Templates](https://github.com/rengineker3/swe573-2022Spring/wiki/Software-Design-Details)
 
-Designs of the project will be added after requirement elicitation is over. 
+Designs of the project can be reached by clicking link at the above. 
