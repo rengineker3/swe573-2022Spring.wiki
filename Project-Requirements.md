@@ -15,7 +15,22 @@
 3.2 System should be provide mind mapping tool so that users can share their knowledge via using it.  
 3.3 System should be provide white board tool so that users can share their knowledge via using it.  
 3.4 System should be provide taking notes tool so that users can use it while they are learning.  
+3.5 Users should be able to share quizzes so that they can evaluate other users knowledge. 
+3.6 System should be provide a collaborative editing feature so that other users can edit content.  
 
 
 ### 4. Landing Page
+
+4.1 System should provide a landing page based on users followings and other users contents so that users can reach both following's content and other users content they might be learn.  
+4.2 System should provide search bar so that users can search content or users.  
+4.3 System should provide tag feature so that users can tag their contents and other users easily find them. 
+
 ### 5. User Interactions
+
+5.1 Users should be able to follow and unfollow each other so that they can up to date other user's sharing. 
+5.2 Users should be able to rate other users content so that they can evaluate the content.
+5.3 Users should be able to comment on other users content so that they can share their thoughts. 
+
+### 6. Admin
+
+6.1 Admin should be able to delete inappropriate contents from system so that system clean up from them. 
