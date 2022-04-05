@@ -27,9 +27,9 @@
 
 ### 5. User Interactions
 
-5.1 Users should be able to follow and unfollow each other so that they can up to date other user's sharing. 
-5.2 Users should be able to rate other users content so that they can evaluate the content.
-5.3 Users should be able to comment on other users content so that they can share their thoughts. 
+5.1 Users should be able to follow and unfollow each other so that they can up to date other user's sharing.  
+5.2 Users should be able to rate other users content so that they can evaluate the content.  
+5.3 Users should be able to comment on other users content so that they can share their thoughts.  
 
 ### 6. Admin
 
