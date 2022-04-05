@@ -5,3 +5,8 @@
 | Adding Issues |  | x |
 | Creating Labels | x |
 | Organizing Wiki Page | x | x |
+| Creating Django App | | | X |
+| Creating Requirements Elicitation Questions | | || X | | | | |
+| Adding Requirements | | ||  | X | | | |
+| Adding Design Documents | | || | | X | | |
+| Presentation MS1 | | ||  | || X | |
