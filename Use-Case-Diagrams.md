@@ -1,1 +1,1 @@
-![Use Case Diagram](https://i.ibb.co/dg6kT7f/Use-case-diagram.jpg" alt="Use-case-diagram)
+![Use Case Diagram](https://i.ibb.co/dg6kT7f/Use-case-diagram.jpg)
